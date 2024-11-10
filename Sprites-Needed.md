@@ -18,15 +18,4 @@ Is the Serpent mount with a Coral Barding. It's copying the vanilla sprite of un
 
 To find out which sprites are still placeholders, check the `mounts.txt` file with all of the mount form templates: https://github.com/danieldelpercio/nationgen/blob/master/data/mounts/mounts.txt
 
-You can Ctrl+F and look for "barding", as all new barded mounts will have that word in their id. Any barded mount template you see that is still using a #copyspr tag (like `#command "#copyspr 3647"`) or a path to a png file that is the same as its non-barded equivalent need a sprite done for them. Here's an example of the latter:
-
-
-#new secondshape
-#id "leogryph_nightmare_mount"
-#command "#name 'Leogryph Nightmare'"
-#command "#spr1 ./graphics/amazon/mounts/nightmare_leogryph.png"
-
-#new secondshape
-#id "leogryph_nightmare_leather_barding_mount"
-#command "#name 'Leogryph Nightmare'"
-#command "#spr1 ./graphics/amazon/mounts/nightmare_leogryph.png"
+You can Ctrl+F and look for "barding", as all new barded mounts will have that word in their id. Any barded mount template you see that is still using a #copyspr tag (like `#command "#copyspr 3647"`) or a path to a png file that is the same as its non-barded equivalent need a sprite done for them.
